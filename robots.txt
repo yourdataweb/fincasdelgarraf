@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fincasdelgarraf.vilanovailageltru.info/sitemap.xml
