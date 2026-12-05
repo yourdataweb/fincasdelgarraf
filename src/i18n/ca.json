@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Carrer de Fernando de Magallanes, 8 · Les Roquetes del Garraf",
     "title": "Fincas Del Garraf, servei a Vilanova",
-    "subtitle": "Fincas Del Garraf és servei a Carrer de Fernando de Magallanes, 8, a Les Roquetes del Garraf. Atenció directa, sense intermediaris.",
+    "subtitle": "Fincas Del Garraf és servei a Carrer de Fernando de Magallanes, 8, , a Les Roquetes del Garraf. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Trucar a la botiga",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Servei a Les Roquetes del Garraf",
@@ -31,7 +31,7 @@
   "about": {
     "eyebrow": "La botiga",
     "title": "Servei de barri, amb tracte directe",
-    "lead": "Fincas Del Garraf és servei a Carrer de Fernando de Magallanes, 8, a Les Roquetes del Garraf.",
+    "lead": "Fincas Del Garraf és servei a Carrer de Fernando de Magallanes, 8, , a Les Roquetes del Garraf.",
     "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
     "body2": "Els clients en destaquen el tracte i la claredat. Fincas Del Garraf treballa a Les Roquetes del Garraf i a la comarca del Garraf.",
     "fact1Label": "On som",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Servei a Carrer de Fernando de Magallanes, 8, Les Roquetes del Garraf.",
+    "tagline": "Servei a Carrer de Fernando de Magallanes, 8, , Les Roquetes del Garraf.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "Fincas Del Garraf · Fincas Del Garraf, servei a Vilanova · Les Roquetes del Garraf",
-    "description": "Servei a Carrer de Fernando de Magallanes, 8, Les Roquetes del Garraf. Fincas Del Garraf, amb atenció directa i telèfon de contacte.",
+    "description": "Servei a Carrer de Fernando de Magallanes, 8, , Les Roquetes del Garraf. Fincas Del Garraf, amb atenció directa i telèfon de contacte.",
     "ogAlt": "Fincas Del Garraf, servei a Les Roquetes del Garraf"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

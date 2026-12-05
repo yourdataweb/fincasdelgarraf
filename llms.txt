@@ -1,10 +1,10 @@
 # Fincas Del Garraf
 
-> Servei a Carrer de Fernando de Magallanes, 8, Les Roquetes del Garraf. Fincas Del Garraf, amb atenció directa i telèfon de contacte.
+> Servei a Carrer de Fernando de Magallanes, 8, , Les Roquetes del Garraf. Fincas Del Garraf, amb atenció directa i telèfon de contacte.
 
 Servei · Vilanova i la Geltrú.
 
-Fincas Del Garraf és servei a Carrer de Fernando de Magallanes, 8, a Les Roquetes del Garraf.
+Fincas Del Garraf és servei a Carrer de Fernando de Magallanes, 8, , a Les Roquetes del Garraf.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://fincasdelgarraf.vilanovailageltru.info/) — default
-- [Español](https://fincasdelgarraf.vilanovailageltru.info/es/)
-- [English](https://fincasdelgarraf.vilanovailageltru.info/en/)
+- [Català](https://fincas-del-garraf.vilanovailageltru.info/) — default
+- [Español](https://fincas-del-garraf.vilanovailageltru.info/es/)
+- [English](https://fincas-del-garraf.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://fincasdelgarraf.vilanovailageltru.info
-- Sitemap: https://fincasdelgarraf.vilanovailageltru.info/sitemap.xml
+- Home: https://fincas-del-garraf.vilanovailageltru.info
+- Sitemap: https://fincas-del-garraf.vilanovailageltru.info/sitemap.xml

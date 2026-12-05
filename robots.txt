@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fincasdelgarraf.vilanovailageltru.info/sitemap.xml
+Sitemap: https://fincas-del-garraf.vilanovailageltru.info/sitemap.xml
